@@ -1,0 +1,6 @@
+# Время жизни ловушки в секундах
+trap-duration: 7
+# Материал стенок
+trap-material: OBSIDIAN
+# Название предмета
+trap-item-name: "&6★Трапка"

@@ -1,0 +1,23 @@
+name: Funtrap
+version: 1.0
+main: me.comaru.funtrap.Main
+api-version: 1.17
+author: comaru
+description: Система уникальных ловушек со скинами
+
+# Ссылка на обязательные плагины, без которых код не запустится
+depend: [WorldGuard, WorldEdit]
+
+commands:
+  ftgive:
+    description: Выдать предмет ловушки конкретного скина
+    permission: funtrap.admin
+  ftreload:
+    description: Перезагрузить конфиг плагина
+    permission: funtrap.admin
+  ftclear:
+    description: Удалить все активные регионы ловушек вручную
+    permission: funtrap.admin
+  trap-skins:
+    description: Открыть меню выбора скина трапки
+    permission: funtrap.use
